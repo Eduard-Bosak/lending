@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Кодировка страницы UTF-8 для поддержки всех символов -->
+    <meta charset="UTF-8">
+    <!-- Совместимость с Internet Explorer -->
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <!-- Адаптивность для мобильных устройств -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Заголовок страницы -->
+    <title>Synading</title>
+    <!-- Подключение глобальных стилей в head -->
+    <link href="styles/global.css" rel="stylesheet" />
+    <!-- Подключение текстовых стилей в head -->
+    <link href="styles/text.css" rel="stylesheet" />
+</head>
+<body>
+
+    <!-- Подключение блочных стилей внутри body для оптимизации загрузки при медленном интернете -->
+    <link href="styles/block.css" rel="stylesheet" />
+
+    <!-- Контейнер модального окна -->
+    <div id="modal" class="modal">
+        <!-- Содержимое модального окна -->
+        <div class="modal-content">
+            <!-- Кнопка закрытия (крестик) -->
+            <span class="close">&times;</span>
+            <!-- Заголовок формы -->
+            <h2>Форма обратной связи</h2>
+            <!-- Форма обратной связи -->
+            <form id="contactForm">
+                <!-- Поле для ввода имени -->
+                <input type="text" id="name" placeholder="Ваше имя" required>
+                <!-- Поле для ввода email с проверкой формата -->
+                <input type="email" id="email" placeholder="Ваш email" required>
+                <!-- Многострочное поле для сообщения -->
+                <textarea id="message" placeholder="Ваше сообщение" required></textarea>
+                <!-- Кнопка отправки формы -->
+                <button type="submit">Отправить</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Подключение скрипта в конце body для быстрой загрузки страницы -->
+    <script src="scripts/main.js"></script>
+</body>
+</html>
